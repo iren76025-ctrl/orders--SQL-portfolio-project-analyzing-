@@ -1,4 +1,4 @@
-# Orders & Users SQL Analysis
+# Orders  SQL Analysis
  SQL data analysis project exploring customer orders, registration date anomalies, and key sales metrics.
 
 ---
