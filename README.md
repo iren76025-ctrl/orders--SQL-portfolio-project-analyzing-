@@ -1,6 +1,5 @@
 # Orders & Users SQL Analysis
-
-An end-to-end SQL data analysis project exploring customer orders, registration date anomalies, and key sales metrics.
+ SQL data analysis project exploring customer orders, registration date anomalies, and key sales metrics.
 
 ---
 
