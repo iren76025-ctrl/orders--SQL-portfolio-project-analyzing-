@@ -4,11 +4,6 @@
 
 This project presents an end-to-end SQL analysis of e-commerce customer behavior, sales performance, order statuses, and cohort retention using SQLite. The workflow includes relational database schema design (with primary/foreign keys and indexes), data cleaning and anomaly correction, business KPI calculations, temporal and geographic segmentation, and cohort data preparation for Tableau visualization.
 
-## Live Dashboards & Related Projects
-
-* **Interactive Tableau Dashboard:** [INSERT TABLEAU DASHBOARD LINK]
-* **Python Cohort & Retention Analysis:** [INSERT GITHUB LINK TO PYTHON COHORT REPO]
-* **Python Order Status & Lost Revenue Analysis:** [INSERT GITHUB LINK TO ORDER STATUS REPO]
 
 ## Tools
 
